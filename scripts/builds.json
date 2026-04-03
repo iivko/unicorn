@@ -1,0 +1,923 @@
+{
+  "asset_base": "/home/master/Projects/anim/animation-figures",
+  "output_base": "/home/master/Projects/unicorn/assets/characters",
+  "gandalf_base_paths": {
+    "skins": "GandalfHardcore Character Asset Pack/Character skin colors",
+    "special_skins": "GandalfHardcore Special skin",
+    "hair_base": "GandalfHardcore Character Asset Pack/Female Hair",
+    "hair_expanded": "GandalfHardcore 58x Hair/30x Female Hair",
+    "clothing": "GandalfHardcore Character Asset Pack/Female Clothing",
+    "hats": "GandalfHardcore 39x Hats/Female Hat",
+    "arms": "GandalfHardcore 14x Arm Layers/GandalfHardcore Arm Layers/Female",
+    "ears": "GandalfHardcore 10x Elven ears/Female Ears",
+    "masks": "GandalfHardcore Masks"
+  },
+  "gandalf_grid": {
+    "frameWidth": 80,
+    "frameHeight": 64,
+    "cols": 10,
+    "rows": 7
+  },
+  "gandalf_anims": {
+    "idle": {
+      "row": 0,
+      "frames": 5,
+      "frameDuration": 200,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 8,
+      "frameDuration": 150,
+      "loop": true
+    },
+    "run": {
+      "row": 2,
+      "frames": 8,
+      "frameDuration": 120,
+      "loop": true
+    },
+    "jump": {
+      "row": 3,
+      "frames": 4,
+      "frameDuration": 140,
+      "loop": false
+    },
+    "crouch": {
+      "row": 4,
+      "frames": 4,
+      "frameDuration": 180,
+      "loop": false
+    },
+    "attack": {
+      "row": 5,
+      "frames": 6,
+      "frameDuration": 120,
+      "loop": false
+    },
+    "death": {
+      "row": 6,
+      "frames": 10,
+      "frameDuration": 150,
+      "loop": false
+    }
+  },
+  "characters": [
+    {
+      "id": "jesel",
+      "name": "Jesel",
+      "category": "free_girls",
+      "tags": [
+        "female",
+        "human",
+        "free"
+      ],
+      "tier": "free",
+      "type": "gandalf",
+      "scale": 5,
+      "layers": [
+        "skins/Female Skin1.png",
+        "clothing/Red Socks.png",
+        "clothing/Corset.png",
+        "hair_expanded/Female Hair18.png"
+      ],
+      "freeAnims": [
+        "idle",
+        "walk"
+      ]
+    },
+    {
+      "id": "tracey",
+      "name": "Tracey",
+      "category": "free_girls",
+      "tags": [
+        "female",
+        "human",
+        "free"
+      ],
+      "tier": "free",
+      "type": "gandalf",
+      "scale": 5,
+      "layers": [
+        "skins/Female Skin1.png",
+        "clothing/Purple Panties and Bra.png",
+        "clothing/Skirt.png",
+        "hair_base/Female Hair4.png"
+      ],
+      "freeAnims": [
+        "idle",
+        "walk"
+      ]
+    },
+    {
+      "id": "chastity",
+      "name": "Chastity",
+      "category": "free_girls",
+      "tags": [
+        "female",
+        "human",
+        "free"
+      ],
+      "tier": "free",
+      "type": "gandalf",
+      "scale": 5,
+      "layers": [
+        "skins/Female Skin3.png",
+        "clothing/Purple Corset v2.png",
+        "hair_base/Female Hair5.png",
+        "masks/Female Mask.png"
+      ],
+      "freeAnims": [
+        "idle",
+        "walk"
+      ]
+    },
+    {
+      "id": "juliet",
+      "name": "Juliet",
+      "category": "free_girls",
+      "tags": [
+        "female",
+        "human",
+        "free"
+      ],
+      "tier": "free",
+      "type": "gandalf",
+      "scale": 5,
+      "layers": [
+        "skins/Female Skin4.png",
+        "clothing/Orange Socks.png",
+        "clothing/Orange Corset.png",
+        "hair_base/Female Hair5.png",
+        "masks/Female Blue Face paint.png"
+      ],
+      "freeAnims": [
+        "idle",
+        "walk"
+      ]
+    },
+    {
+      "id": "nikki",
+      "name": "Nikki",
+      "category": "free_girls",
+      "tags": [
+        "female",
+        "demon",
+        "free"
+      ],
+      "tier": "free",
+      "type": "gandalf",
+      "scale": 5,
+      "layers": [
+        "special_skins/Female Demon skin.png",
+        "hair_expanded/Female Hair18.png"
+      ],
+      "freeAnims": [
+        "idle",
+        "walk"
+      ]
+    },
+    {
+      "id": "blonde_adventurer",
+      "name": "Blonde Adventurer",
+      "category": "gandalf_girls",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid",
+      "type": "gandalf",
+      "scale": 4,
+      "layers": [
+        "skins/Female Skin2.png",
+        "clothing/Boots.png",
+        "clothing/Skirt.png",
+        "clothing/Blue Corset v2.png",
+        "hair_base/Female Hair4.png",
+        "hats/Female Blue cap.png"
+      ]
+    },
+    {
+      "id": "redhead_brawler",
+      "name": "Redhead Brawler",
+      "category": "gandalf_girls",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid",
+      "type": "gandalf",
+      "scale": 4,
+      "layers": [
+        "skins/Female Skin1.png",
+        "clothing/Red Socks.png",
+        "clothing/Red Panties and Bra.png",
+        "arms/Opera Gloves red.png",
+        "hair_base/Female Hair3.png"
+      ]
+    },
+    {
+      "id": "dark_elf_sorceress",
+      "name": "Dark Elf Sorceress",
+      "category": "gandalf_girls",
+      "tags": [
+        "female",
+        "elf",
+        "premium"
+      ],
+      "tier": "paid",
+      "type": "gandalf",
+      "scale": 4,
+      "layers": [
+        "skins/Female Skin4.png",
+        "ears/Elven Ears3.png",
+        "clothing/Purple Socks.png",
+        "clothing/Skirt.png",
+        "clothing/Purple Corset v2.png",
+        "arms/Opera Gloves purple.png",
+        "hair_base/Female Hair5.png",
+        "hats/Witch hat.png"
+      ]
+    },
+    {
+      "id": "village_girl",
+      "name": "Village Girl",
+      "category": "gandalf_girls",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid",
+      "type": "gandalf",
+      "scale": 4,
+      "layers": [
+        "skins/Female Skin3.png",
+        "clothing/Green Socks.png",
+        "clothing/Skirt.png",
+        "clothing/Green Corset.png",
+        "hair_base/Female Hair2.png",
+        "hats/Farming Hat F.png"
+      ]
+    },
+    {
+      "id": "bunny_warrior",
+      "name": "Bunny Warrior",
+      "category": "gandalf_girls",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid",
+      "type": "gandalf",
+      "scale": 4,
+      "layers": [
+        "skins/Female Skin1.png",
+        "clothing/Orange Socks.png",
+        "clothing/Orange Panties and Bra.png",
+        "arms/Opera Gloves orange.png",
+        "hair_base/Female Hair1.png",
+        "hats/Bunny ears3.png"
+      ]
+    },
+    {
+      "id": "santa_girl",
+      "name": "Santa Girl",
+      "category": "gandalf_girls",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid",
+      "type": "gandalf",
+      "scale": 4,
+      "layers": [
+        "skins/Female Skin1.png",
+        "clothing/Red Socks.png",
+        "clothing/Skirt.png",
+        "clothing/Corset.png",
+        "hair_base/Female Hair3.png",
+        "hats/Female Santa hat.png"
+      ]
+    },
+    {
+      "id": "royal_blue",
+      "name": "Royal Blue",
+      "category": "gandalf_girls",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid",
+      "type": "gandalf",
+      "scale": 4,
+      "layers": [
+        "skins/Female Skin2.png",
+        "clothing/Skyblue Socks.png",
+        "clothing/Skirt.png",
+        "clothing/Blue Corset.png",
+        "hair_base/Female Hair4.png",
+        "hats/Female Hat2.png"
+      ]
+    },
+    {
+      "id": "purple_enchantress",
+      "name": "Purple Enchantress",
+      "category": "gandalf_girls",
+      "tags": [
+        "female",
+        "elf",
+        "premium"
+      ],
+      "tier": "paid",
+      "type": "gandalf",
+      "scale": 4,
+      "layers": [
+        "skins/Female Skin5.png",
+        "ears/Elven Ears1.png",
+        "clothing/Purple Socks.png",
+        "clothing/Purple Panties and Bra.png",
+        "arms/Opera Gloves purple.png",
+        "hair_base/Female Hair5.png"
+      ]
+    },
+    {
+      "id": "green_ranger",
+      "name": "Green Ranger",
+      "category": "gandalf_girls",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid",
+      "type": "gandalf",
+      "scale": 4,
+      "layers": [
+        "skins/Female Skin3.png",
+        "clothing/Boots.png",
+        "clothing/Green Panties and Bra.png",
+        "arms/Opera Gloves green.png",
+        "hair_base/Female Hair2.png",
+        "hats/Female Green cap.png"
+      ]
+    },
+    {
+      "id": "skyblue_maiden",
+      "name": "Skyblue Maiden",
+      "category": "gandalf_girls",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid",
+      "type": "gandalf",
+      "scale": 4,
+      "layers": [
+        "skins/Female Skin2.png",
+        "clothing/Skyblue Socks.png",
+        "clothing/Skirt.png",
+        "clothing/Skyblue Panties and Bra.png",
+        "hair_base/Female Hair4.png",
+        "hats/Female Hat5.png"
+      ]
+    },
+    {
+      "id": "warrior",
+      "name": "Warrior",
+      "type": "sheet",
+      "category": "warriors",
+      "tags": [
+        "male",
+        "fighter",
+        "premium"
+      ],
+      "tier": "paid",
+      "scale": 4,
+      "source": "GandalfHardcore FREE Warrior/GandalfHardcore Warrior.png",
+      "grid": {
+        "frameWidth": 80,
+        "frameHeight": 64
+      },
+      "baseSpeed": 1.8,
+      "spawnWeight": 0.6,
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 5,
+          "frameDuration": 200,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 8,
+          "frameDuration": 150,
+          "loop": true
+        },
+        "run": {
+          "row": 2,
+          "frames": 8,
+          "frameDuration": 120,
+          "loop": true
+        },
+        "jump": {
+          "row": 3,
+          "frames": 4,
+          "frameDuration": 140,
+          "loop": false
+        },
+        "crouch": {
+          "row": 4,
+          "frames": 4,
+          "frameDuration": 180,
+          "loop": false
+        },
+        "attack": {
+          "row": 5,
+          "frames": 6,
+          "frameDuration": 120,
+          "loop": false
+        },
+        "death": {
+          "row": 6,
+          "frames": 10,
+          "frameDuration": 150,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "samurai",
+      "name": "Samurai",
+      "type": "sheet",
+      "category": "warriors",
+      "tags": [
+        "male",
+        "fighter",
+        "premium"
+      ],
+      "tier": "paid",
+      "scale": 3,
+      "source": "FREE_Samurai 2D Pixel Art v1.2/Sprites/samurai_combined.png",
+      "grid": {
+        "frameWidth": 96,
+        "frameHeight": 96
+      },
+      "baseSpeed": 1.5,
+      "spawnWeight": 0.5,
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 10,
+          "frameDuration": 150,
+          "loop": true
+        },
+        "run": {
+          "row": 1,
+          "frames": 16,
+          "frameDuration": 80,
+          "loop": true
+        },
+        "attack": {
+          "row": 2,
+          "frames": 7,
+          "frameDuration": 100,
+          "loop": false
+        },
+        "hurt": {
+          "row": 3,
+          "frames": 4,
+          "frameDuration": 200,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "doggy",
+      "name": "Doggy",
+      "type": "sheet",
+      "category": "pets",
+      "tags": [
+        "pet",
+        "animal"
+      ],
+      "tier": "free",
+      "scale": 4,
+      "source": "GandalfHardcore Pet companion/GandalfHardcore doggy sheet.png",
+      "grid": {
+        "frameWidth": 32,
+        "frameHeight": 32
+      },
+      "baseSpeed": 1.0,
+      "spawnWeight": 0.4,
+      "animations": {
+        "walk": {
+          "row": 0,
+          "frames": 6,
+          "frameDuration": 150,
+          "loop": true
+        },
+        "sit": {
+          "row": 1,
+          "frames": 6,
+          "frameDuration": 200,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "type": "sheet",
+      "category": "pets",
+      "tags": [
+        "pet",
+        "animal"
+      ],
+      "tier": "free",
+      "scale": 4,
+      "source": "GandalfHardcore Pet companion/GandalfHardcore fox.png",
+      "grid": {
+        "frameWidth": 32,
+        "frameHeight": 32
+      },
+      "baseSpeed": 1.2,
+      "spawnWeight": 0.4,
+      "animations": {
+        "walk": {
+          "row": 0,
+          "frames": 6,
+          "frameDuration": 140,
+          "loop": true
+        },
+        "sit": {
+          "row": 1,
+          "frames": 6,
+          "frameDuration": 200,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "wisp",
+      "name": "Wisp",
+      "type": "sheet",
+      "category": "pets",
+      "tags": [
+        "pet",
+        "magical"
+      ],
+      "tier": "free",
+      "scale": 4,
+      "source": "GandalfHardcore Pet companion/GandalfHardcore Wisp.png",
+      "grid": {
+        "frameWidth": 32,
+        "frameHeight": 32
+      },
+      "baseSpeed": 0.6,
+      "spawnWeight": 0.3,
+      "opacity": 0.8,
+      "animations": {
+        "float": {
+          "row": 0,
+          "frames": 5,
+          "frameDuration": 200,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "slime_green",
+      "name": "Green Slime",
+      "type": "sheet",
+      "category": "slimes",
+      "tags": [
+        "monster",
+        "slime"
+      ],
+      "tier": "free",
+      "scale": 4,
+      "source": "GandalfHardcore Slime Enemy/Slime green.png",
+      "grid": {
+        "frameWidth": 32,
+        "frameHeight": 32
+      },
+      "baseSpeed": 0.6,
+      "spawnWeight": 0.3,
+      "animations": {
+        "bounce": {
+          "row": 0,
+          "frames": 6,
+          "frameDuration": 180,
+          "loop": true
+        },
+        "squish": {
+          "row": 1,
+          "frames": 5,
+          "frameDuration": 200,
+          "loop": false
+        },
+        "die": {
+          "row": 2,
+          "frames": 8,
+          "frameDuration": 120,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "slime_blue",
+      "name": "Blue Slime",
+      "type": "sheet",
+      "category": "slimes",
+      "tags": [
+        "monster",
+        "slime"
+      ],
+      "tier": "free",
+      "scale": 4,
+      "source": "GandalfHardcore Slime Enemy/Slime blue.png",
+      "grid": {
+        "frameWidth": 32,
+        "frameHeight": 32
+      },
+      "baseSpeed": 0.5,
+      "spawnWeight": 0.2,
+      "animations": {
+        "bounce": {
+          "row": 0,
+          "frames": 6,
+          "frameDuration": 200,
+          "loop": true
+        },
+        "squish": {
+          "row": 1,
+          "frames": 5,
+          "frameDuration": 220,
+          "loop": false
+        },
+        "die": {
+          "row": 2,
+          "frames": 8,
+          "frameDuration": 120,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "slime_red",
+      "name": "Red Slime",
+      "type": "sheet",
+      "category": "slimes",
+      "tags": [
+        "monster",
+        "slime"
+      ],
+      "tier": "free",
+      "scale": 4,
+      "source": "GandalfHardcore Slime Enemy/Slime red.png",
+      "grid": {
+        "frameWidth": 32,
+        "frameHeight": 32
+      },
+      "baseSpeed": 0.7,
+      "spawnWeight": 0.2,
+      "animations": {
+        "bounce": {
+          "row": 0,
+          "frames": 6,
+          "frameDuration": 160,
+          "loop": true
+        },
+        "squish": {
+          "row": 1,
+          "frames": 5,
+          "frameDuration": 180,
+          "loop": false
+        },
+        "die": {
+          "row": 2,
+          "frames": 8,
+          "frameDuration": 120,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "sapphire_light",
+      "name": "Sapphire (Light)",
+      "type": "strip",
+      "category": "sapphire",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid_sapphire",
+      "scale": 3,
+      "skinRow": 0,
+      "sourceDir": "Free",
+      "grid": {
+        "frameWidth": 64,
+        "frameHeight": 128
+      },
+      "animations": {
+        "idle": {
+          "file": "64X128_Idle_Free.png",
+          "frames": 8,
+          "frameDuration": 200,
+          "loop": true
+        },
+        "walk": {
+          "file": "64X128_Walking_Free.png",
+          "frames": 10,
+          "frameDuration": 150,
+          "loop": true
+        },
+        "run": {
+          "file": "64X128_Runing_Free.png",
+          "frames": 8,
+          "frameDuration": 120,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "sapphire_tan",
+      "name": "Sapphire (Tan)",
+      "type": "strip",
+      "category": "sapphire",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid_sapphire",
+      "scale": 3,
+      "skinRow": 1,
+      "sourceDir": "Free",
+      "grid": {
+        "frameWidth": 64,
+        "frameHeight": 128
+      },
+      "animations": {
+        "idle": {
+          "file": "64X128_Idle_Free.png",
+          "frames": 8,
+          "frameDuration": 200,
+          "loop": true
+        },
+        "walk": {
+          "file": "64X128_Walking_Free.png",
+          "frames": 10,
+          "frameDuration": 150,
+          "loop": true
+        },
+        "run": {
+          "file": "64X128_Runing_Free.png",
+          "frames": 8,
+          "frameDuration": 120,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "sapphire_brown",
+      "name": "Sapphire (Brown)",
+      "type": "strip",
+      "category": "sapphire",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid_sapphire",
+      "scale": 3,
+      "skinRow": 2,
+      "sourceDir": "Free",
+      "grid": {
+        "frameWidth": 64,
+        "frameHeight": 128
+      },
+      "animations": {
+        "idle": {
+          "file": "64X128_Idle_Free.png",
+          "frames": 8,
+          "frameDuration": 200,
+          "loop": true
+        },
+        "walk": {
+          "file": "64X128_Walking_Free.png",
+          "frames": 10,
+          "frameDuration": 150,
+          "loop": true
+        },
+        "run": {
+          "file": "64X128_Runing_Free.png",
+          "frames": 8,
+          "frameDuration": 120,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "sapphire_dark",
+      "name": "Sapphire (Dark)",
+      "type": "strip",
+      "category": "sapphire",
+      "tags": [
+        "female",
+        "human",
+        "premium"
+      ],
+      "tier": "paid_sapphire",
+      "scale": 3,
+      "skinRow": 3,
+      "sourceDir": "Free",
+      "grid": {
+        "frameWidth": 64,
+        "frameHeight": 128
+      },
+      "animations": {
+        "idle": {
+          "file": "64X128_Idle_Free.png",
+          "frames": 8,
+          "frameDuration": 200,
+          "loop": true
+        },
+        "walk": {
+          "file": "64X128_Walking_Free.png",
+          "frames": 10,
+          "frameDuration": 150,
+          "loop": true
+        },
+        "run": {
+          "file": "64X128_Runing_Free.png",
+          "frames": 8,
+          "frameDuration": 120,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "fufu",
+      "name": "Fufu (War)",
+      "type": "individual",
+      "category": "fufu",
+      "tags": [
+        "female",
+        "fighter",
+        "premium",
+        "highres"
+      ],
+      "tier": "paid_fufu",
+      "targetHeight": 200,
+      "frameSkip": 2,
+      "sourceBase": "animations",
+      "animations": {
+        "idle_side": {
+          "dir": "movement/idle_side",
+          "maxFrames": 30,
+          "frameDuration": 80,
+          "loop": true
+        },
+        "run": {
+          "dir": "movement/run",
+          "maxFrames": 30,
+          "frameDuration": 60,
+          "loop": true
+        },
+        "kick": {
+          "dir": "combat/kick",
+          "maxFrames": 25,
+          "frameDuration": 60,
+          "loop": false
+        },
+        "punch": {
+          "dir": "combat/punch",
+          "maxFrames": 25,
+          "frameDuration": 50,
+          "loop": false
+        },
+        "die": {
+          "dir": "combat/die",
+          "maxFrames": 30,
+          "frameDuration": 70,
+          "loop": false
+        },
+        "recover": {
+          "dir": "combat/recover",
+          "maxFrames": 25,
+          "frameDuration": 60,
+          "loop": false
+        }
+      }
+    }
+  ]
+}

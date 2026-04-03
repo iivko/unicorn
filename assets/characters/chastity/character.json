@@ -1,0 +1,122 @@
+{
+  "id": "chastity",
+  "name": "Chastity",
+  "category": "free_girls",
+  "tags": [
+    "female",
+    "human",
+    "free"
+  ],
+  "tier": "free",
+  "thumbnail": "thumbnail.png",
+  "display": {
+    "frameWidth": 400,
+    "frameHeight": 320,
+    "nativeWidth": 80,
+    "nativeHeight": 64,
+    "scale": 5,
+    "groundOffset": 0,
+    "flipX": false,
+    "opacity": 1.0,
+    "shadow": true
+  },
+  "animations": {
+    "idle": {
+      "frames": 5,
+      "frameDuration": 200,
+      "loop": true
+    },
+    "walk": {
+      "frames": 8,
+      "frameDuration": 150,
+      "loop": true
+    },
+    "run": {
+      "frames": 8,
+      "frameDuration": 120,
+      "loop": true
+    },
+    "jump": {
+      "frames": 4,
+      "frameDuration": 140,
+      "loop": false
+    },
+    "crouch": {
+      "frames": 4,
+      "frameDuration": 180,
+      "loop": false
+    },
+    "attack": {
+      "frames": 6,
+      "frameDuration": 120,
+      "loop": false
+    },
+    "death": {
+      "frames": 10,
+      "frameDuration": 150,
+      "loop": false
+    }
+  },
+  "physics": {
+    "baseSpeed": 1.5,
+    "runSpeed": 3.0,
+    "gravity": 0,
+    "jumpVelocity": -8,
+    "bounciness": 0,
+    "boundingBox": {
+      "x": 0.2,
+      "y": 0.1,
+      "w": 0.6,
+      "h": 0.9
+    }
+  },
+  "behaviors": {
+    "primary": "walk",
+    "secondaryMovement": "run",
+    "runChance": 0.0,
+    "onEdge": "idle",
+    "onEdgeDuration": [
+      2000,
+      4000
+    ],
+    "afterEdge": "turn",
+    "afterEdgeChain": {
+      "turn": 1.0
+    },
+    "randomActions": [],
+    "spawnWeight": 1.0,
+    "spawnDirection": "random",
+    "spawnY": "ground",
+    "lifetime": null,
+    "onDespawn": null,
+    "despawnDelay": 0
+  },
+  "interactions": {
+    "clickable": true,
+    "onClick": "idle",
+    "onDoubleClick": null,
+    "onHover": null,
+    "onMeet": {}
+  },
+  "defaults": {
+    "enabled": true,
+    "speed": 1.0,
+    "size": 1.0,
+    "spawnRate": "normal"
+  },
+  "atlas": {
+    "file": "atlas.png",
+    "rows": {
+      "idle": 0,
+      "walk": 1,
+      "run": 2,
+      "jump": 3,
+      "crouch": 4,
+      "attack": 5,
+      "death": 6
+    },
+    "frameWidth": 400,
+    "frameHeight": 320,
+    "cols": 10
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "grid": {
+    "frameWidth": 80,
+    "frameHeight": 64,
+    "cols": 10,
+    "rows": 7
+  },
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 5,
+      "frameDuration": 200,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 8,
+      "frameDuration": 150,
+      "loop": true
+    },
+    "run": {
+      "row": 2,
+      "frames": 8,
+      "frameDuration": 120,
+      "loop": true
+    },
+    "jump": {
+      "row": 3,
+      "frames": 4,
+      "frameDuration": 140,
+      "loop": false
+    },
+    "crouch": {
+      "row": 4,
+      "frames": 4,
+      "frameDuration": 180,
+      "loop": false
+    },
+    "attack": {
+      "row": 5,
+      "frames": 6,
+      "frameDuration": 120,
+      "loop": false
+    },
+    "death": {
+      "row": 6,
+      "frames": 10,
+      "frameDuration": 150,
+      "loop": false
+    }
+  },
+  "layerOrder": [
+    "skin",
+    "ears",
+    "back",
+    "clothing",
+    "arms",
+    "hair",
+    "hat",
+    "mask",
+    "hands",
+    "effect"
+  ],
+  "categories": {
+    "skin": {
+      "type": "single",
+      "required": true,
+      "label": "Skin",
+      "files": [
+        "skins/Female Skin1.png",
+        "skins/Female Skin2.png",
+        "skins/Female Skin3.png",
+        "skins/Female Skin4.png",
+        "skins/Female Skin5.png",
+        "special_skins/Female Demon skin.png",
+        "special_skins/Female Devil skin.png",
+        "special_skins/Female Ghost skin.png",
+        "special_skins/Female Orc skin.png",
+        "special_skins/Female Zombie skin.png"
+      ]
+    },
+    "ears": {
+      "type": "single",
+      "required": false,
+      "label": "Ears",
+      "files": [
+        "ears/Elven Ears1.png",
+        "ears/Elven Ears2.png",
+        "ears/Elven Ears3.png",
+        "ears/Elven Ears4.png",
+        "ears/Elven Ears5.png"
+      ]
+    },
+    "back": {
+      "type": "single",
+      "required": false,
+      "label": "Back",
+      "files": [
+        "back/Backpack.png",
+        "back/Cape blue.png",
+        "back/Cape green.png",
+        "back/Cape orange.png",
+        "back/Cape purple.png",
+        "back/Cape red.png",
+        "back/Female Circle Shield.png",
+        "back/Female Lantern.png",
+        "back/Small Backpack.png"
+      ]
+    },
+    "clothing": {
+      "type": "multi",
+      "required": false,
+      "label": "Clothing",
+      "files": [],
+      "subcategories": {
+        "Corsets": [
+          "clothing/Armored Corset.png",
+          "clothing/Blue Corset Long Sleeves.png",
+          "clothing/Blue Corset v2 Long Sleeves.png",
+          "clothing/Blue Corset v2.png",
+          "clothing/Blue Corset.png",
+          "clothing/Corset Long Sleeves.png",
+          "clothing/Corset v2 Long Sleeves.png",
+          "clothing/Corset v2.png",
+          "clothing/Corset.png",
+          "clothing/Green Corset Long Sleeves.png",
+          "clothing/Green Corset v2 Long Sleeves.png",
+          "clothing/Green Corset v2.png",
+          "clothing/Green Corset.png",
+          "clothing/Orange Corset Long Sleeves.png",
+          "clothing/Orange Corset v2 Long Sleeves.png",
+          "clothing/Orange Corset v2.png",
+          "clothing/Orange Corset.png",
+          "clothing/Purple Corset Long Sleeves.png",
+          "clothing/Purple Corset v2 Long Sleeves.png",
+          "clothing/Purple Corset v2.png",
+          "clothing/Purple Corset.png"
+        ],
+        "Bodices": [
+          "clothing/Blue Bodice Long Sleeves.png",
+          "clothing/Blue Bodice Mid Sleeves.png",
+          "clothing/Blue Bodice.png",
+          "clothing/Green Bodice Long Sleeves.png",
+          "clothing/Green Bodice Mid Sleeves.png",
+          "clothing/Green Bodice.png",
+          "clothing/Orange Bodice Long Sleeves.png",
+          "clothing/Orange Bodice Mid Sleeves.png",
+          "clothing/Orange Bodice.png",
+          "clothing/Purple Bodice Long Sleeves.png",
+          "clothing/Purple Bodice Mid Sleeves.png",
+          "clothing/Purple Bodice.png",
+          "clothing/Red Bodice Long Sleeves.png",
+          "clothing/Red Bodice Mid Sleeves.png",
+          "clothing/Red Bodice.png"
+        ],
+        "Dresses": [
+          "clothing/Blue dress.png",
+          "clothing/Fancy Blue Dress.png",
+          "clothing/Long dress blue.png",
+          "clothing/Long dress green.png",
+          "clothing/Long dress orange.png",
+          "clothing/Long dress purple.png",
+          "clothing/Long dress red.png",
+          "clothing/Queen Dress.png"
+        ],
+        "Bikinis": [
+          "clothing/Blue bikini.png",
+          "clothing/Green bikini.png",
+          "clothing/Orange bikini.png",
+          "clothing/Purple bikini.png",
+          "clothing/Red bikini.png"
+        ],
+        "Underwear": [
+          "clothing/Blue Panties and Bra.png",
+          "clothing/Green Panties and Bra.png",
+          "clothing/Orange Panties and Bra.png",
+          "clothing/Purple Panties and Bra.png",
+          "clothing/Red Panties and Bra.png",
+          "clothing/Skyblue Panties and Bra.png"
+        ],
+        "Boots & Socks": [
+          "clothing/Black Thigh-High Boots.png",
+          "clothing/Boots.png",
+          "clothing/Brown Thigh-High Boots.png",
+          "clothing/Green Socks.png",
+          "clothing/Orange Socks.png",
+          "clothing/Pink Thigh-High Boots.png",
+          "clothing/Purple Socks.png",
+          "clothing/Red Socks.png",
+          "clothing/Red Thigh-High Boots.png",
+          "clothing/Skyblue Socks.png",
+          "clothing/Socks.png"
+        ],
+        "Skirts": [
+          "clothing/Short Skirt.png",
+          "clothing/Skirt.png"
+        ]
+      }
+    },
+    "arms": {
+      "type": "single",
+      "required": false,
+      "label": "Arms",
+      "files": [
+        "arms/Opera Gloves blue.png",
+        "arms/Opera Gloves brown.png",
+        "arms/Opera Gloves green.png",
+        "arms/Opera Gloves orange.png",
+        "arms/Opera Gloves purple.png",
+        "arms/Opera Gloves red.png",
+        "arms/Opera Gloves.png"
+      ]
+    },
+    "hair": {
+      "type": "single",
+      "required": false,
+      "label": "Hair",
+      "files": [
+        "hair/Female Hair1.png",
+        "hair/Female Hair10.png",
+        "hair/Female Hair11.png",
+        "hair/Female Hair12.png",
+        "hair/Female Hair13.png",
+        "hair/Female Hair14.png",
+        "hair/Female Hair15.png",
+        "hair/Female Hair16.png",
+        "hair/Female Hair17.png",
+        "hair/Female Hair18.png",
+        "hair/Female Hair19.png",
+        "hair/Female Hair2.png",
+        "hair/Female Hair20.png",
+        "hair/Female Hair21.png",
+        "hair/Female Hair22.png",
+        "hair/Female Hair23.png",
+        "hair/Female Hair24.png",
+        "hair/Female Hair25.png",
+        "hair/Female Hair26.png",
+        "hair/Female Hair27.png",
+        "hair/Female Hair28.png",
+        "hair/Female Hair29.png",
+        "hair/Female Hair3.png",
+        "hair/Female Hair30.png",
+        "hair/Female Hair31.png",
+        "hair/Female Hair32.png",
+        "hair/Female Hair33.png",
+        "hair/Female Hair34.png",
+        "hair/Female Hair35.png",
+        "hair/Female Hair4.png",
+        "hair/Female Hair5.png",
+        "hair/Female Hair6.png",
+        "hair/Female Hair7.png",
+        "hair/Female Hair8.png",
+        "hair/Female Hair9.png"
+      ]
+    },
+    "hat": {
+      "type": "single",
+      "required": false,
+      "label": "Hat",
+      "files": [
+        "hats/Bunny ears1.png",
+        "hats/Bunny ears2.png",
+        "hats/Bunny ears3.png",
+        "hats/Bunny ears4.png",
+        "hats/Bunny ears5.png",
+        "hats/Farming Hat F.png",
+        "hats/Female Blue cap.png",
+        "hats/Female Green cap.png",
+        "hats/Female Hat1.png",
+        "hats/Female Hat2.png",
+        "hats/Female Hat3.png",
+        "hats/Female Hat4.png",
+        "hats/Female Hat5.png",
+        "hats/Female Mining Helmet.png",
+        "hats/Female Orange cap.png",
+        "hats/Female Purple cap.png",
+        "hats/Female Red cap.png",
+        "hats/Female Santa hat.png",
+        "hats/Witch hat.png"
+      ]
+    },
+    "mask": {
+      "type": "single",
+      "required": false,
+      "label": "Mask",
+      "files": [
+        "masks/Female Blue Face paint.png",
+        "masks/Female Mask.png",
+        "masks/Female Plague Mask.png"
+      ]
+    },
+    "hands": {
+      "type": "single",
+      "required": false,
+      "label": "Hands",
+      "files": [
+        "hands/Basket.png",
+        "hands/Bronze Axe.png",
+        "hands/Bronze Pickaxe.png",
+        "hands/Bronze Sword.png",
+        "hands/Diamond Axe.png",
+        "hands/Diamond Pickaxe.png",
+        "hands/Diamond Sword.png",
+        "hands/Flower.png",
+        "hands/Golden Axe.png",
+        "hands/Golden Pickaxe.png",
+        "hands/Golden Sword.png",
+        "hands/Hoe F.png",
+        "hands/Iron Axe.png",
+        "hands/Iron Pickaxe.png",
+        "hands/Iron Sword.png",
+        "hands/Stick.png",
+        "hands/Wooden Axe.png",
+        "hands/Wooden Pickaxe.png",
+        "hands/Wooden Sword.png"
+      ]
+    },
+    "effect": {
+      "type": "single",
+      "required": false,
+      "label": "Effect",
+      "files": [
+        "effects/Character effects blood blue.png",
+        "effects/Character effects blood green.png",
+        "effects/Character effects blood.png",
+        "effects/Character effects buff blue.png",
+        "effects/Character effects buff red.png",
+        "effects/Character effects buff.png",
+        "effects/Character effects curved blue.png",
+        "effects/Character effects curved lines.png",
+        "effects/Character effects curved orange.png",
+        "effects/Character effects debuff black.png",
+        "effects/Character effects debuff gray brown.png",
+        "effects/Character effects debuff.png",
+        "effects/Character effects hearts blue.png",
+        "effects/Character effects hearts pink.png",
+        "effects/Character effects hearts.png",
+        "effects/Character effects lines green.png",
+        "effects/Character effects lines yellow.png",
+        "effects/Character effects lines.png",
+        "effects/Character effects stars blue.png",
+        "effects/Character effects stars pink.png",
+        "effects/Character effects stars teal.png",
+        "effects/Character effects stars v2.png",
+        "effects/Character effects stars white.png",
+        "effects/Character effects stars.png"
+      ]
+    }
+  }
+}

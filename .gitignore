@@ -1,0 +1,41 @@
+# Build artifacts
+*.zip
+content.min.js
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Chrome extension dev
+*.pem
+*.crx
+
+# Claude
+.claude/
+
+# Python
+*.pyc
+__pycache__/

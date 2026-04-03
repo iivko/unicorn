@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Unicorn</h1>
+      <label class="master-toggle">
+        <input type="checkbox" id="enabled" checked>
+        <span>Enabled</span>
+      </label>
+    </header>
+
+    <div id="character-list">
+      <p class="loading">Loading characters...</p>
+    </div>
+
+    <section id="editor-section">
+      <button id="btn-editor" class="btn-tool">Open Character Editor</button>
+    </section>
+
+    <section id="controls-section">
+      <h2>Keyboard Controls</h2>
+      <div class="controls-grid">
+        <div class="control-group">
+          <h3>General</h3>
+          <div class="key-row"><kbd>Ctrl</kbd>+<kbd>Q</kbd> <span>Toggle control mode</span></div>
+          <div class="key-row"><kbd>Tab</kbd> <span>Next character</span></div>
+          <div class="key-row"><kbd>Shift</kbd>+<kbd>Tab</kbd> <span>Previous character</span></div>
+        </div>
+        <div class="control-group">
+          <h3>Movement</h3>
+          <div class="key-row"><kbd>A</kbd><kbd>D</kbd> / <kbd>&larr;</kbd><kbd>&rarr;</kbd> <span>Walk</span></div>
+          <div class="key-row"><kbd>Shift</kbd> + move <span>Run</span></div>
+          <div class="key-row"><kbd>W</kbd> / <kbd>&uarr;</kbd> / <kbd>Space</kbd> <span>Jump</span></div>
+          <div class="key-row"><kbd>S</kbd> / <kbd>&darr;</kbd> <span>Crouch</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blocklist-section">
+      <h2>Site Blocklist</h2>
+      <textarea id="blocklist" rows="3" placeholder="One domain per line (e.g. youtube.com)"></textarea>
+      <button id="btn-save-blocklist" class="btn-tool" style="margin-top:4px">Save Blocklist</button>
+    </section>
+
+    <footer>
+      <span class="version">v1.0.0</span>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
