@@ -18,7 +18,7 @@
 
 ![Unicorn in action](assets/preview.png)
 
-<video src="assets/demo.mp4" autoplay loop muted playsinline width="100%"></video>
+https://github.com/iivko/unicorn/raw/main/assets/demo.mp4
 
 ---
 
